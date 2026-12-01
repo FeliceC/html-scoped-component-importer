@@ -13,7 +13,7 @@ const DEMO_PAGES = [
   { name: 'reference', fileName: 'reference.html', label: '📖 Reference', title: 'Technical Reference', description: 'Exact signatures, lifecycle, ordering and error semantics of the dispatcher, event bus, shared state and logger.' }
 ];
 
-const SITE_URL = 'https://felicec.github.io/html-scoped-component-importer/';
+const SITE_URL = 'https://scoped.felicecaricati.com/';
 const SITE_NAME = 'html-scoped-component-importer';
 const OG_IMAGE_FILE_NAME = 'og-image.png';
 
