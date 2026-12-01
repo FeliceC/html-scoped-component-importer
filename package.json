@@ -24,7 +24,7 @@
   "description": "Async html scoped components dispatcher",
   "repository": "https://github.com/FeliceC/html-scoped-component-importer",
   "author": "Felice Caricati <felice.caricati@gmail.com> (https://www.felicecaricati.com)",
-  "homepage": "https://felicec.github.io/html-scoped-component-importer/",
+  "homepage": "https://scoped.felicecaricati.com/",
   "scripts": {
     "start": "webpack-dev-server --mode development --open",
     "build": "webpack --mode production",
